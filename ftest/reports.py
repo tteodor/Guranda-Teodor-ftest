@@ -20,7 +20,7 @@ class ConsoleReport:
     def summary_report(self, target: str, passed: int, total: int, details: List[FuzzingTestResult]) -> None:
         print(f'\n[{target}] Фаззинг завершен. Пройдено: {passed}/{total}')
         for res in details:
-            print(f'[{res.status}] {test_id}')
+            print(f'[{res.status}] {res.test_id}')
             if res.status == 'Failed':
                 print(f'Входные данные: {res.input_data}\nОшибка: {res.error_message}')
 
@@ -35,7 +35,7 @@ class TestSuiteLog:
     
     @property
     def passed_tests(self) -> int:
-        return sum(1 for res in self._results if res.status = 'Passed')
+        return sum(1 for res in self._results if res.status == 'Passed')
     
     @property
     def total_tests(self) -> int:
