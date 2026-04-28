@@ -1,7 +1,7 @@
 class FtestBaseError(Exception):
   """Базовый класс исключений для библиотеки ftest"""
   def __init__(self, message: str):
-    super.__init__(message)
+    super().__init__(message)
     self.message = message
 
 class SignatureParsingError(FtestBaseError):
