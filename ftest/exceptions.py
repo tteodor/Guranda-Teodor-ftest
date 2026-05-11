@@ -8,7 +8,7 @@ class SignatureParsingError(FtestBaseError):
   """Вызывается если не получилось распарсить сигнатуру"""
   def __init__(self, func_name: str, reason: str):
     self.func_name = func_name
-    super.__init__(f'Не удалось получить сигнатуру функции {func_name}')
+    super().__init__(f'Не удалось получить сигнатуру функции {func_name}')
 
 class FuzzingGenerationError(FtestBaseError):
   """Вызывается если данный тип не поддерживается фаззингом"""

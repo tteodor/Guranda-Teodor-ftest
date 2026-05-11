@@ -1,8 +1,2 @@
-python libs:
-dataclasses
-inspect
-itertools
-libcst
-functools
-typing
-
+libcst==1.8.6
+pytest==9.0.3

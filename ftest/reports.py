@@ -1,5 +1,8 @@
 from typing import Protocol, List, Any, runtime_checkable
 from dataclasses import dataclass
+import logging
+
+logger = logging.getLogger('ftest')
 
 @dataclass(frozen=True)
 class FuzzingTestResult:
@@ -12,17 +15,20 @@ class FuzzingTestResult:
 @runtime_checkable
 class ReportProtocol(Protocol):
     """Протокол  для генерации результатов"""
-    def summary_report(self, target: str, passed: int, total: int, details: List[FuzzingTestResult]) -> None:
+    @staticmethod
+    def summary_report(target: str, passed: int, total: int, details: List[FuzzingTestResult]) -> None:
         pass
 
 class ConsoleReport:
-    """Вывод результатов в стандартный поток вывода"""
-    def summary_report(self, target: str, passed: int, total: int, details: List[FuzzingTestResult]) -> None:
-        print(f'\n[{target}] Фаззинг завершен. Пройдено: {passed}/{total}')
+    """Вывод результатов через стандартный логгер"""
+    @staticmethod
+    def summary_report(target: str, passed: int, total: int, details: List[FuzzingTestResult]) -> None:
+        logger.info(f'\n[FUZZING] Функция {target}. Пройдено: {passed}/{total}')
         for res in details:
-            print(f'[{res.status}] {res.test_id}')
+            logger.info(f'[{res.status}] {res.test_id}')
             if res.status == 'Failed':
-                print(f'Входные данные: {res.input_data}\nОшибка: {res.error_message}')
+                args_str = ", ".join(repr(arg) for arg in res.input_data)
+                logger.info(f'Воспроизвести: {target}({args_str})\nОшибка: {res.error_message}')
 
 class TestSuiteLog:
     """Хранилище результатов тестов"""

@@ -18,8 +18,8 @@ class ArithmeticMutation(cst.CSTTransformer):
 
 class CompareMutation(cst.CSTTransformer):
     """Класс для мутаций сравнений"""
-    def leave_Comparison(self, original_node: cst.BinaryOperation,
-                                    updated_node: cst.BinaryOperation) -> Union[cst.BinaryOperation, cst.CSTNode]:
+    def leave_Comparison(self, original_node: cst.Comparison,
+                                    updated_node: cst.Comparison) -> Union[cst.Comparison, cst.CSTNode]:
         new_signs = []
         for sign in updated_node.comparisons:
             op = sign.operator
@@ -30,7 +30,7 @@ class CompareMutation(cst.CSTTransformer):
                 new_op = cst.Equal()
             elif isinstance(op, cst.GreaterThan):
                 new_op = cst.LowerThan()
-            elif isinstance(op, cst.LowerThan()):
+            elif isinstance(op, cst.LowerThan):
                 new_op = cst.GreaterThan()        
             
             new_signs.append(sign.with_changes(operator=new_op))
