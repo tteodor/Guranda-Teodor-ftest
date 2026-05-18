@@ -56,7 +56,7 @@ def run_fuzzing_task(func: Callable, config: FuzzingConfig, check_func: Callable
                                    tuple(test_kwargs.values()), "failed on check_func"))
                 else:
                     log.add_result(FuzzingTestResult(f'test_{idx}', 'Passed',
-                                   tuple(test_kwargs.values()), "failed on check_func"))
+                                   tuple(test_kwargs.values())))
             except Exception as e:
                 log.add_result(FuzzingTestResult(f'test_{idx}', 'Failed',
                                tuple(test_kwargs.values()), type(e).__name__ + ': ' + str(e)))
@@ -66,7 +66,7 @@ def run_fuzzing_task(func: Callable, config: FuzzingConfig, check_func: Callable
             try:
                 result = func(**test_kwargs)
                 if check_func is not None and not check_func(test_kwargs, result):
-                    log.add_result(FuzzingTestResult(f'test_{idx}', 'Failed on check_func', combo))
+                    log.add_result(FuzzingTestResult(f'test_{idx}', 'Failed', combo, 'failed on check_func'))
                 else:
                     log.add_result(FuzzingTestResult(f'test_{idx}', 'Passed', combo))
             except Exception as e:

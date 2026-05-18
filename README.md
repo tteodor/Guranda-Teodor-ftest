@@ -19,7 +19,16 @@
 
 
 # Тестовый пример
-Тестовый пример представлен в main.py, для запуска склонируйте репозиторий(git clone) и запустите python3 main.py в корне
+Тестовый пример представлен в main.py, для запуска склонируйте репозиторий(git clone) и запустите python3 main.py в корне. Вывод тестового примера в main_output.txt
 
-# Вывод тестового примера в main_output.txt
+# Тестирование библиотеки с pytest (тесты в папке tests/)
+python3 -m pytest --cov=ftest tests/ > coverage.txt
+Вывод в coverage.txt
+
+# Поддерживается сборка через докер:
+1. docker compose up --build ftest_main - для main.py
+2. docker compose up --build ftest_coverage - для отчета pytest-cov
+
+# Профилирование
+Результат профилирования находится в profiling.ipynb
 

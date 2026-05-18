@@ -1,0 +1,29 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-9.0.3, pluggy-1.6.0
+rootdir: /home/teodor/mipt_hw/Guranda-Teodor-ftest
+plugins: cov-7.1.0
+collected 8 items
+
+tests/test_generator.py ....                                             [ 50%]
+tests/test_mutation.py ..                                                [ 75%]
+tests/test_registry.py ..                                                [100%]
+
+================================ tests coverage ================================
+_______________ coverage: platform linux, python 3.12.3-final-0 ________________
+
+Name                            Stmts   Miss  Cover
+---------------------------------------------------
+ftest/__init__.py                   5      0   100%
+ftest/config.py                    13      0   100%
+ftest/exceptions.py                12      4    67%
+ftest/fuzzing/__init__.py           0      0   100%
+ftest/fuzzing/decorator.py         52     32    38%
+ftest/fuzzing/generator.py         39     10    74%
+ftest/mutation/__init__.py          0      0   100%
+ftest/mutation/decorator.py        72     50    31%
+ftest/mutation/transformer.py      29      4    86%
+ftest/registry.py                  28      8    71%
+ftest/reports.py                   36     12    67%
+---------------------------------------------------
+TOTAL                             286    120    58%
+============================== 8 passed in 0.36s ===============================

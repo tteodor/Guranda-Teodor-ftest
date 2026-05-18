@@ -1,0 +1,15 @@
+services:
+  ftest_main:
+    build: .
+    container_name: ftest_main
+    volumes:
+      - .:/build
+    command: python main.py
+
+  ftest_coverage:
+    build: .
+    container_name: ftest_coverage
+    volumes:
+      - .:/build
+    command: sh -c "python3 -m pytest --cov=ftest tests/ > coverage.txt && cat coverage.txt"
+

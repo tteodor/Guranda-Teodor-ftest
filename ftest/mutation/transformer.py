@@ -29,8 +29,8 @@ class CompareMutation(cst.CSTTransformer):
             elif isinstance(op, cst.NotEqual):
                 new_op = cst.Equal()
             elif isinstance(op, cst.GreaterThan):
-                new_op = cst.LowerThan()
-            elif isinstance(op, cst.LowerThan):
+                new_op = cst.LessThan()
+            elif isinstance(op, cst.LessThan):
                 new_op = cst.GreaterThan()        
             
             new_signs.append(sign.with_changes(operator=new_op))
