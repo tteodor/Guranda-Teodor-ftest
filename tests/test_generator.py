@@ -3,7 +3,7 @@ import libcst as cst
 
 from ftest.config import FuzzingConfig
 from ftest.fuzzing.generator import BoundDataGenerator
-from ftest.fuzzing.decorator import ftest_fuzzing
+from ftest.fuzzing.decorator import ftest_fuzzing, run_fuzzing_task
 from ftest.registry import TestRegistry
 TestRegistry.__test__ = False
 
@@ -40,4 +40,16 @@ def test_dict_generation():
     data = BoundDataGenerator.get_bound(dict, config)
 
     assert {} in data
+
+def test_run_fuzzing():
+    def foo(a: int, b: str, c: list, d: dict):
+        if a == 0:
+            raise ValueError
+        return 0
+
+    def check_func(input: int, res: int):
+        return res is True
+    
+    run_fuzzing_task(foo, FuzzingConfig(use_random=True, min_int=-10, max_int=10, max_runs=100), check_func)
+    run_fuzzing_task(foo, FuzzingConfig(use_random=False, min_int=-10, max_int=10, max_runs=100), check_func)
 

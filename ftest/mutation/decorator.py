@@ -1,5 +1,6 @@
 import inspect
 import libcst as cst
+import textwrap
 
 from functools import wraps
 from typing import Callable, List, Any, Dict
@@ -61,7 +62,7 @@ def run_mutation_task(func: Callable, tests: List[Dict[str, Any]], expected_resu
     except Exception as e:
         raise FtestBaseError(f'Не удалось извлечь исходный код: {e}')
     
-    tree = cst.parse_module(source_code)
+    tree = cst.parse_module(textwrap.dedent(source_code))
     tree_mutated = tree.visit(RemoveDecorator(target_decorator = "ftest_mutation"))
     if config.arithmetic:
         tree_mutated = tree_mutated.visit(ArithmeticMutation())

@@ -30,4 +30,5 @@ def test_regisrty_registration():
     assert registry.fuzzing_targets[-1]['func'].__name__ == "foo"
     assert registry.mutation_targets[-1]['func'].__name__ == "boo"
     assert registry.mutation_targets[-1]['tests'] == [{"a": 1}]
+    registry.run_all()
 
