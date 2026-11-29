@@ -1,0 +1,192 @@
+INFO:ftest:
+====== запуск ftest ======
+
+INFO:ftest:
+[FUZZING] Функция check_human_data. Пройдено: 23/50
+INFO:ftest:[Failed] test_0
+INFO:ftest:Воспроизвести: check_human_data('oIgCzqKFKA6uBIw3b8EXQKPB8pPudYsaDiiqmto', -557)
+Ошибка: ValueError: 
+INFO:ftest:[Passed] test_1
+INFO:ftest:[Passed] test_2
+INFO:ftest:[Passed] test_3
+INFO:ftest:[Failed] test_4
+INFO:ftest:Воспроизвести: check_human_data('u3ZsfBC8fefxySmHvRDRMkYQdNyRRLg0epxEBU8nGhSUQ34vNqexj0RqHhbP', -998)
+Ошибка: ValueError: 
+INFO:ftest:[Passed] test_5
+INFO:ftest:[Passed] test_6
+INFO:ftest:[Passed] test_7
+INFO:ftest:[Passed] test_8
+INFO:ftest:[Failed] test_9
+INFO:ftest:Воспроизвести: check_human_data('tqVELCaptTnHKLjCuAOptfAd8wt5gIQYHcWj939QRBOdQFOBsADZpkT6e5bumtEqRbsUKPYIvgAtcQXMPauiZuthkpBPviY17TH', -822)
+Ошибка: ValueError: 
+INFO:ftest:[Passed] test_10
+INFO:ftest:[Failed] test_11
+INFO:ftest:Воспроизвести: check_human_data('A4tcBwQ14TFNJt', -811)
+Ошибка: ValueError: 
+INFO:ftest:[Passed] test_12
+INFO:ftest:[Failed] test_13
+INFO:ftest:Воспроизвести: check_human_data('sOlY6sV4LeXWAyX', -341)
+Ошибка: ValueError: 
+INFO:ftest:[Passed] test_14
+INFO:ftest:[Failed] test_15
+INFO:ftest:Воспроизвести: check_human_data('T7zYTtI0XkOyGXqy7zbmDPtTu9U9ZWvetJvUDLzA0DIzwCWfIJGgobYkVrLXkged', -996)
+Ошибка: ValueError: 
+INFO:ftest:[Failed] test_16
+INFO:ftest:Воспроизвести: check_human_data('47Vx6M8kttwR', -79)
+Ошибка: ValueError: 
+INFO:ftest:[Passed] test_17
+INFO:ftest:[Failed] test_18
+INFO:ftest:Воспроизвести: check_human_data('CZC58wDhoxFCfHqgWNH5jpYZrNKcV6Ezw2as4hvWu8HlgI54P2rsUTApQ7BpUVQeqRI6WFA2FG2PInAPJNPs5wfzqlH3zoZ0', -713)
+Ошибка: ValueError: 
+INFO:ftest:[Passed] test_19
+INFO:ftest:[Failed] test_20
+INFO:ftest:Воспроизвести: check_human_data('Vg3URi9poXuvWAN85vEj7agA1b0KYGZJB1nn8VzuzNaSYBCgmH5dGHM5rsf37Fzbfg', -537)
+Ошибка: ValueError: 
+INFO:ftest:[Failed] test_21
+INFO:ftest:Воспроизвести: check_human_data('DS7R9NFi9dxHCnEBVm0YX2YtoGRwnsn3GtY0Net8AqaFK60zG4o4EwcGEThZQ6PPKmbvsn7d86fwpuj6VGTQCbEzqrrEOM1ml', -619)
+Ошибка: ValueError: 
+INFO:ftest:[Passed] test_22
+INFO:ftest:[Failed] test_23
+INFO:ftest:Воспроизвести: check_human_data('fCpWVlrCBSLNlzAVa7RtUQz2GJr6ksJqL5CYLCshsDqSVlg1oC3MWUwvwnGsjILntMFa8C1YVLInkDsIkR5JMLOh', -168)
+Ошибка: ValueError: 
+INFO:ftest:[Failed] test_24
+INFO:ftest:Воспроизвести: check_human_data('fb', -817)
+Ошибка: ValueError: 
+INFO:ftest:[Failed] test_25
+INFO:ftest:Воспроизвести: check_human_data('PKwhizb5oP11iHT1tp6dKamfJI7ofRFqF3LuxYx7xRLgXPARF1yAq96YMoVKyn24QpDXWAOkgyIu3O', -989)
+Ошибка: ValueError: 
+INFO:ftest:[Failed] test_26
+INFO:ftest:Воспроизвести: check_human_data('XkgK7Ner61DH2Nenm11J973JpiJ5chgyQVizJZxTlPnC1v4U2dYBGMGiZ7z9BRBHeMYvuH', -771)
+Ошибка: ValueError: 
+INFO:ftest:[Passed] test_27
+INFO:ftest:[Passed] test_28
+INFO:ftest:[Failed] test_29
+INFO:ftest:Воспроизвести: check_human_data('mf1pQY9NXQ6LdVhRwLyEY4OdVk9bRqr24WdYQJ2ntL9DjDxwljrcmL1rzsjSKEvFkCpkXiMdlyHAvzM', -539)
+Ошибка: ValueError: 
+INFO:ftest:[Failed] test_30
+INFO:ftest:Воспроизвести: check_human_data('zj17iXAdxAlCbCIgSTCWmTNsLQMJ9GPOUjC8BEkd9sNZu', -802)
+Ошибка: ValueError: 
+INFO:ftest:[Passed] test_31
+INFO:ftest:[Passed] test_32
+INFO:ftest:[Passed] test_33
+INFO:ftest:[Failed] test_34
+INFO:ftest:Воспроизвести: check_human_data('g7e0EH3eeI', -274)
+Ошибка: ValueError: 
+INFO:ftest:[Failed] test_35
+INFO:ftest:Воспроизвести: check_human_data('v4kVx3loeoDzJegOKOUcg6PQkNS2TN5RYwvlpJLHyMDytSCl5u64w', -202)
+Ошибка: ValueError: 
+INFO:ftest:[Failed] test_36
+INFO:ftest:Воспроизвести: check_human_data('n6zpSiM6sd94LjYnvsV', -975)
+Ошибка: ValueError: 
+INFO:ftest:[Passed] test_37
+INFO:ftest:[Passed] test_38
+INFO:ftest:[Failed] test_39
+INFO:ftest:Воспроизвести: check_human_data('Dp5OWFJYMQDd6nzaz089YnlXIj9Qyx3t3eQleH5vbEbfvfKoE1FYgocXbsP3iCxUfaev2MUvPvIviDj92N7tO5DWP6havQE9wj', -273)
+Ошибка: ValueError: 
+INFO:ftest:[Passed] test_40
+INFO:ftest:[Failed] test_41
+INFO:ftest:Воспроизвести: check_human_data('GWijBBijA7Fs5RvKtUDRPKQkAu6NA6eXJ7r4tro2tnwyxk3hKKPW6Q7KbicXdPBFBZSPRcZ2sFD3YvNDkp3zpzjZM41', -408)
+Ошибка: ValueError: 
+INFO:ftest:[Failed] test_42
+INFO:ftest:Воспроизвести: check_human_data('1Og0WhtO3uArIEfLHu8e45vBnpsVJAK0655ZTcQREP9uX7APETjSgYLDpH5fCk0', -775)
+Ошибка: ValueError: 
+INFO:ftest:[Failed] test_43
+INFO:ftest:Воспроизвести: check_human_data('7YT8o1DpTFn17vSDfQ0uZp6DjewoOaN5tDlhxEvvvug5X3m6Dy4GFeBXas3fW6dP', -375)
+Ошибка: ValueError: 
+INFO:ftest:[Passed] test_44
+INFO:ftest:[Failed] test_45
+INFO:ftest:Воспроизвести: check_human_data('jJoehBgSe4anjZh1KS5LKq5Je40Ijr9CDy5e1weamSykBRWSdNFkGE', -75)
+Ошибка: ValueError: 
+INFO:ftest:[Passed] test_46
+INFO:ftest:[Failed] test_47
+INFO:ftest:Воспроизвести: check_human_data('YZEY2WvaUY16650OLfAlZ4', -607)
+Ошибка: ValueError: 
+INFO:ftest:[Failed] test_48
+INFO:ftest:Воспроизвести: check_human_data('nZMj6LlZnG7FZhgAu5rfYwYpu9JpRVN7URJyWTt', -37)
+Ошибка: ValueError: 
+INFO:ftest:[Failed] test_49
+INFO:ftest:Воспроизвести: check_human_data('IiFrDamOEjZfynYkvX3plfNw9MZ9Z7R39GCwM', -624)
+Ошибка: ValueError: 
+INFO:ftest:
+[FUZZING] Функция bad_mult. Пройдено: 40/50
+INFO:ftest:[Passed] test_0
+INFO:ftest:[Passed] test_1
+INFO:ftest:[Passed] test_2
+INFO:ftest:[Passed] test_3
+INFO:ftest:[Passed] test_4
+INFO:ftest:[Passed] test_5
+INFO:ftest:[Passed] test_6
+INFO:ftest:[Passed] test_7
+INFO:ftest:[Failed] test_8
+INFO:ftest:Воспроизвести: bad_mult(4, 23)
+Ошибка: failed on check_func
+INFO:ftest:[Passed] test_9
+INFO:ftest:[Failed] test_10
+INFO:ftest:Воспроизвести: bad_mult(3, 25)
+Ошибка: failed on check_func
+INFO:ftest:[Passed] test_11
+INFO:ftest:[Passed] test_12
+INFO:ftest:[Passed] test_13
+INFO:ftest:[Failed] test_14
+INFO:ftest:Воспроизвести: bad_mult(3, -2)
+Ошибка: failed on check_func
+INFO:ftest:[Passed] test_15
+INFO:ftest:[Passed] test_16
+INFO:ftest:[Failed] test_17
+INFO:ftest:Воспроизвести: bad_mult(3, -7)
+Ошибка: failed on check_func
+INFO:ftest:[Passed] test_18
+INFO:ftest:[Passed] test_19
+INFO:ftest:[Passed] test_20
+INFO:ftest:[Passed] test_21
+INFO:ftest:[Failed] test_22
+INFO:ftest:Воспроизвести: bad_mult(8, -5)
+Ошибка: failed on check_func
+INFO:ftest:[Passed] test_23
+INFO:ftest:[Passed] test_24
+INFO:ftest:[Passed] test_25
+INFO:ftest:[Passed] test_26
+INFO:ftest:[Failed] test_27
+INFO:ftest:Воспроизвести: bad_mult(8, 8)
+Ошибка: failed on check_func
+INFO:ftest:[Passed] test_28
+INFO:ftest:[Passed] test_29
+INFO:ftest:[Passed] test_30
+INFO:ftest:[Passed] test_31
+INFO:ftest:[Passed] test_32
+INFO:ftest:[Passed] test_33
+INFO:ftest:[Passed] test_34
+INFO:ftest:[Passed] test_35
+INFO:ftest:[Passed] test_36
+INFO:ftest:[Passed] test_37
+INFO:ftest:[Passed] test_38
+INFO:ftest:[Failed] test_39
+INFO:ftest:Воспроизвести: bad_mult(3, 30)
+Ошибка: failed on check_func
+INFO:ftest:[Passed] test_40
+INFO:ftest:[Failed] test_41
+INFO:ftest:Воспроизвести: bad_mult(2, -20)
+Ошибка: failed on check_func
+INFO:ftest:[Failed] test_42
+INFO:ftest:Воспроизвести: bad_mult(2, 27)
+Ошибка: failed on check_func
+INFO:ftest:[Passed] test_43
+INFO:ftest:[Failed] test_44
+INFO:ftest:Воспроизвести: bad_mult(8, -2)
+Ошибка: failed on check_func
+INFO:ftest:[Passed] test_45
+INFO:ftest:[Passed] test_46
+INFO:ftest:[Passed] test_47
+INFO:ftest:[Passed] test_48
+INFO:ftest:[Passed] test_49
+INFO:ftest:
+[MUTATION] запуск для one_plus_sum
+INFO:ftest:[Passed] 1
+INFO:ftest:[Failed] 2
+Входные данные: {'first': 1, 'second': -1}
+INFO:ftest:[Failed] 3
+Входные данные: {'first': 0, 'second': 0}
+INFO:ftest:[one_plus_sum] Мутационное тестирование завершено. Убито мутантов: 1/3
+INFO:ftest:
+====== тестирование ftest завершено ======
+
